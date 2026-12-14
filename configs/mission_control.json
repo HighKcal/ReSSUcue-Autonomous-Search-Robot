@@ -1,0 +1,55 @@
+{
+  "motion_config": "configs/motion.json",
+  "control": {
+    "host": "127.0.0.1",
+    "port": 18841
+  },
+  "tunnel": {
+    "enabled": true,
+    "config_path": "configs/pi.local.json",
+    "remote_host": "127.0.0.1",
+    "remote_port": 18831,
+    "reuse_existing": false
+  },
+  "vision": {
+    "host": "",
+    "port": 8765,
+    "timeout": 2.0,
+    "retry": 1.0,
+    "stale": 1.5
+  },
+  "yolo": {
+    "model_path": "models/yolo-final/model.pt",
+    "python_executable": "",
+    "input_size": 640,
+    "conf": 0.25,
+    "iou": 0.45,
+    "threads": 2,
+    "auto_start": true
+  },
+  "mapping": {
+    "path_limit": 4000,
+    "wall_limit": 8000,
+    "range_stale_s": 1.5
+  },
+  "ui": {
+    "width": 1440,
+    "height": 900,
+    "session_output": "outputs",
+    "analysis_max_age_seconds": 0.75
+  },
+  "discovery": {
+    "target_classes": [
+      "rescue_target"
+    ],
+    "pin_limit": 500,
+    "source_limit": 256
+  },
+  "manual": {
+    "lease_ms": 400,
+    "heartbeat_seconds": 0.1,
+    "input_fresh_seconds": 0.2,
+    "input_poll_seconds": 0.02,
+    "gui_heartbeat_seconds": 0.05
+  }
+}

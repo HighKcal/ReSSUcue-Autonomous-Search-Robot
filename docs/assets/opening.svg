@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="364" viewBox="0 0 1120 364" role="img" aria-labelledby="title desc">
+<title id="title">측면 초음파에서 통로를 찾는 방법</title>
+<desc id="desc">합성 표본 18, 29, 30, 29, 19, 18 cm. 3번에서 열림 확정, 6번에서 끝 확정.</desc>
+<rect width="1120" height="364" rx="18" fill="#0c182a"/>
+<g font-family="Malgun Gothic, Apple SD Gothic Neo, Noto Sans CJK KR, Noto Sans KR, Arial, sans-serif">
+<text x="38" y="45" fill="#f2f6fc" font-size="23" font-weight="700" text-anchor="start">측면 거리  /  cm</text>
+<text x="1076" y="45" fill="#abbdd3" font-size="18" font-weight="400" text-anchor="end">합성 예시     ·     오른쪽 초음파</text>
+<rect x="179" y="67" width="550" height="190" fill="#133435" rx="10"/>
+<path d="M58 126 H1060" fill="none" stroke="#3f526e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M58 226 H1060" fill="none" stroke="#3f526e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M58 126 H1060" fill="none" stroke="#ffc36e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 7"/>
+<path d="M100 226 L283 116 L466 106 L649 116 L832 216 L1015 226" fill="none" stroke="#58e0c2" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="100" cy="226" r="7" fill="#f2f6fc" stroke="#0c182a" stroke-width="3"/>
+<text x="100" y="211" fill="#f2f6fc" font-size="22" font-weight="700" text-anchor="middle">18</text>
+<text x="100" y="288" fill="#abbdd3" font-size="17" font-weight="400" text-anchor="middle">#1</text>
+<text x="100" y="328" fill="#f2f6fc" font-size="21" font-weight="400" text-anchor="middle">직전 벽</text>
+<circle cx="283" cy="116" r="7" fill="#f2f6fc" stroke="#0c182a" stroke-width="3"/>
+<text x="283" y="101" fill="#f2f6fc" font-size="22" font-weight="700" text-anchor="middle">29</text>
+<text x="283" y="288" fill="#abbdd3" font-size="17" font-weight="400" text-anchor="middle">#2</text>
+<text x="283" y="328" fill="#f2f6fc" font-size="21" font-weight="400" text-anchor="middle">첫 상승</text>
+<circle cx="466" cy="106" r="9" fill="#58e0c2" stroke="#0c182a" stroke-width="3"/>
+<text x="466" y="91" fill="#f2f6fc" font-size="22" font-weight="700" text-anchor="middle">30</text>
+<text x="466" y="288" fill="#abbdd3" font-size="17" font-weight="400" text-anchor="middle">#3</text>
+<text x="466" y="328" fill="#58e0c2" font-size="21" font-weight="700" text-anchor="middle">열림 확정</text>
+<circle cx="649" cy="116" r="7" fill="#f2f6fc" stroke="#0c182a" stroke-width="3"/>
+<text x="649" y="101" fill="#f2f6fc" font-size="22" font-weight="700" text-anchor="middle">29</text>
+<text x="649" y="288" fill="#abbdd3" font-size="17" font-weight="400" text-anchor="middle">#4</text>
+<text x="649" y="328" fill="#f2f6fc" font-size="21" font-weight="400" text-anchor="middle">열림 유지</text>
+<circle cx="832" cy="216" r="7" fill="#f2f6fc" stroke="#0c182a" stroke-width="3"/>
+<text x="832" y="201" fill="#f2f6fc" font-size="22" font-weight="700" text-anchor="middle">19</text>
+<text x="832" y="288" fill="#abbdd3" font-size="17" font-weight="400" text-anchor="middle">#5</text>
+<text x="832" y="328" fill="#f2f6fc" font-size="21" font-weight="400" text-anchor="middle">첫 감소</text>
+<circle cx="1015" cy="226" r="9" fill="#58e0c2" stroke="#0c182a" stroke-width="3"/>
+<text x="1015" y="211" fill="#f2f6fc" font-size="22" font-weight="700" text-anchor="middle">18</text>
+<text x="1015" y="288" fill="#abbdd3" font-size="17" font-weight="400" text-anchor="middle">#6</text>
+<text x="1015" y="328" fill="#58e0c2" font-size="21" font-weight="700" text-anchor="middle">끝 확정</text>
+<text x="1058" y="113" fill="#ffc36e" font-size="19" font-weight="700" text-anchor="end">18 + 10 = 28</text>
+<text x="463" y="212" fill="#58e0c2" font-size="21" font-weight="700" text-anchor="middle">유효 거리 2회 연속</text>
+</g>
+</svg>

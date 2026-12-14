@@ -1,0 +1,4 @@
+# Windows 노트북에서 관제 화면을 열려면 Python 설치 시 Tcl/Tk 항목도 선택한다.
+numpy==2.2.6
+opencv-python==4.12.0.88
+Pillow==13.0.0

@@ -1,0 +1,41 @@
+{
+  "description": "2026-12-08 흰 봉제인형 rescue_target 모델",
+  "task": "detect",
+  "mode": "full_data_fit",
+  "classes": {
+    "0": "rescue_target"
+  },
+  "training_imgsz": 640,
+  "deployment_imgsz": 640,
+  "input": {
+    "imgsz": 640,
+    "shape_nchw": [
+      1,
+      3,
+      640,
+      640
+    ],
+    "dtype": "float32"
+  },
+  "postprocess": {
+    "conf": 0.25,
+    "iou": 0.45,
+    "max_det": 100,
+    "class_aware_nms": true,
+    "output": "original-image xyxy pixel coordinates"
+  },
+  "validation_reuses_training_images": true,
+  "independent_validation": false,
+  "independent_test": false,
+  "model_family": "YOLO11n detect",
+  "target": "흰 봉제인형",
+  "sha256": "69b388829cf15d92124fb0013128b906e0cf30b70f40da26219ef0b337550313",
+  "base_source": {
+    "url": "https://github.com/ultralytics/assets/releases/download/v8.3.0/yolo11n.pt",
+    "sha256": "0ebbc80d4a7680d14987a577cd21342b65ecfd94632bd9a8da63ae6417644ee1",
+    "license": "Ultralytics AGPL-3.0 / Enterprise"
+  },
+  "score_meaning": "학습 사진을 재사용했다. 새로운 환경에서의 정확도는 미확인이다.",
+  "original_sha256": "cfa0b85ae0379886d669498b516fb0cd7c914287433bfcc232149e00daa0977c",
+  "distribution_note": "공개본에서는 학습 PC의 절대 경로 5곳만 상대 이름으로 바꿨다. 원본과 텐서 바이트가 같다."
+}

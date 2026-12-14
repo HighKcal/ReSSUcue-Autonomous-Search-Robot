@@ -1,0 +1,7 @@
+* text=auto eol=lf
+*.hex binary
+*.pt binary
+*.png binary
+*.svg text eol=lf
+*.csv text eol=lf
+*.json text eol=lf

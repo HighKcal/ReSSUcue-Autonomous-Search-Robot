@@ -1,0 +1,6 @@
+# PC의 GUI 환경과 같은 환경에 설치하거나 --yolo-python으로 분리할 수 있다.
+-r requirements.txt
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.10.0+cpu
+torchvision==0.25.0+cpu
+ultralytics==8.4.202

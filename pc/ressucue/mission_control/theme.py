@@ -1,0 +1,9 @@
+"""자동·수동 화면에서 함께 쓰는 색과 한글 글꼴."""
+
+BG, CARD, SOFT, BORDER = "#141414", "#1D1D1D", "#272727", "#383838"
+INK, MUTED, FAINT = "#F2F2EF", "#B0B0AB", "#73736F"
+PRIMARY, ON_PRIMARY, RED = "#EAEAE6", "#1A1A1A", "#C64A4A"
+FONT = "Malgun Gothic"
+TEAL = PRIMARY
+GRID = "#303030"
+PIN = PRIMARY

@@ -1,0 +1,6 @@
+{
+  "private": true,
+  "description": "ReSSUcue Uno 최종 HEX의 무장비 회귀시험 의존성",
+  "scripts": { "test": "node firmware_test.cjs" },
+  "devDependencies": { "avr8js": "0.21.1" }
+}

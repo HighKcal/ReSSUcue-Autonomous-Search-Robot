@@ -1,0 +1,4 @@
+{
+  "target": "robot@raspberrypi.local",
+  "identity_file": "~/.ssh/id_ed25519"
+}

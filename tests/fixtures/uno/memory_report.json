@@ -1,0 +1,13 @@
+{
+  "firmware": "UC3M/11",
+  "board": "Arduino Uno R3 / ATmega328P / 16MHz",
+  "flash_bytes": 28170,
+  "flash_limit": 32256,
+  "static_sram_bytes": 1305,
+  "sram_limit": 2048,
+  "hex": "ressucue.ino.hex",
+  "hex_sha256": "235b6c1de389bd24f6720926831ddf07ab8cd612e199a11975395270ce6f3925",
+  "settings_sha256": "666a314496e3bb31228955e397dcaa966d7555ccf8a0772d3d4b2d47e7bfcb0c",
+  "generated_header_sha256": "d135b564294c59ebf7f55e25669a6e0bf51e9285560fb8f0f952f131fc5e2339",
+  "hardware_access": false
+}
